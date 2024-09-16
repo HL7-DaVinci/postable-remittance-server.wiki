@@ -7,4 +7,4 @@ In scenarios where remits are missing due to any reasons, providers/vendors can 
 
 ## Summary
 
-[Athenahealth](https://www.athenahealth.com/) is providing Reference Implementation (RI) for Postable remittance IG ([Tech Specification](https://confluence.hl7.org/display/DVP/Postable+Remittance+Technical+Specification)). This document outlines design specification for RI.
+[Athenahealth](https://www.athenahealth.com/) is providing Reference Implementation (RI) for Postable remittance IG ([Tech Specification](https://confluence.hl7.org/display/DVP/Postable+Remittance+Technical+Specification)). This document outlines implementation details.
