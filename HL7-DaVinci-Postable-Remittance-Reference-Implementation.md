@@ -7,6 +7,6 @@ The [Postable Remittance IG](https://confluence.hl7.org/display/DVP/Postable+Rem
 In scenarios where remits are missing due to any reasons, providers/vendors can request a copy of an already issued 835 or paper remit via the API, and payers/clearinghouses will respond with an attachment which is the copy of the HIPAA compliant 835 or pdf of a paper remit that the payer/clearinghouse already issued​.
 
 All data in this implementation are mock data.
-Contact [amouradian@athenahealth.com](mailto:amouradian@athenahealth.com) for comments on this Reference Implementation
+Contact [amouradian@athenahealth.com](mailto:amouradian@athenahealth.com) or [cmiao@athenahealth.com](mailto:cmiao@athenahealth.com) for comments on this Reference Implementation
 
 
