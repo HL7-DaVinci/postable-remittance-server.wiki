@@ -1,8 +1,8 @@
 This section provides scenarios that demonstrate various capabilities of the FHIR Postable Remit operations. You can also explore these scenarios using the [postman collection](https://github.com/HL7-DaVinci/postable-remittance-server/blob/develop/test-data/HL7-Postable-Remit.postman_collection.json).
 
-## [/$searchByClaim](https://postable-remittance-server.davinci.hl7.org/swagger-ui/index.html#/Search%20By%20Claim/searchByClaim)
+## /$searchByClaim
 <details>
-<summary>Sample request for /$searchByClaim. Click to expand.</summary>
+<summary>Sample request for [/$searchByClaim](https://postable-remittance-server.davinci.hl7.org/swagger-ui/index.html#/Search%20By%20Claim/searchByClaim). Click to expand.</summary>
 
 ```
 {
@@ -53,9 +53,9 @@ This section provides scenarios that demonstrate various capabilities of the FHI
 ```
 </details>
 
-## [/$searchByPatient](https://postable-remittance-server.davinci.hl7.org/swagger-ui/index.html#/Search%20By%20Patient/searchByPatient)
+## /$searchByPatient
 <details>
-<summary>Sample request for /$searchByPatient. Click to expand.</summary>
+<summary>Sample request for [/$searchByPatient](https://postable-remittance-server.davinci.hl7.org/swagger-ui/index.html#/Search%20By%20Patient/searchByPatient). Click to expand.</summary>
 
 ```
 {
@@ -107,6 +107,71 @@ This section provides scenarios that demonstrate various capabilities of the FHI
 </details>
 
 ## /$searchByPayment
+<details>
+<summary>Sample request for [/$searchByPayment](https://postable-remittance-server.davinci.hl7.org/swagger-ui/index.html#/Search%20By%20Payment/searchByPayment). Click to expand.</summary>
+
+```
+{
+  "resourceType": "Parameters",
+  "parameter": [
+    {
+      "name": "TIN",
+      "valueString": "123456789"
+    },
+    {
+      "name": "DateOfService",
+      "valuePeriod": {
+        "start": "2023-08-01",
+        "end": "2023-08-31"
+      }
+    },
+    {
+      "name": "Payment",
+      "part": [
+        {
+          "name": "PaymentIssueDate",
+          "valuePeriod": {
+            "start": "2023-09-01",
+            "end": "2023-11-30"
+          }
+        },
+        {
+          "name": "PaymentAmount",
+          "part": [
+            {
+              "name": "PaymentAmountLow",
+              "valueMoney": {
+                "value": 10,
+                "currency": "USD"
+              }
+            },
+            {
+              "name": "PaymentAmountHigh",
+              "valueMoney": {
+                "value": 150,
+                "currency": "USD"
+              }
+            }
+          ]
+        },
+        {
+          "name": "PaymentNumber",
+          "valueString": "A123456"
+        }
+      ]
+    },
+    {
+      "name": "PayerID",
+      "valueString": "12345"
+    },
+    {
+      "name": "PayerName",
+      "valueString": "ABCDE"
+    }
+  ]
+}
+```
+</details>
 
 ## /$downloadRemittance
 
