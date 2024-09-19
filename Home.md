@@ -15,7 +15,7 @@ Posting remittance service is built with Springboot framework and can be easily 
 It's using Postgres 16 for storing mock data. We are using h2 in-memory database for unit and integration tests.
 
 You can follow step by step [instructions](https://github.com/HL7-DaVinci/postable-remittance-server#local-setup) and bring up postable remittance service locally.
-It has [initial data seed](https://github.com/HL7-DaVinci/postable-remittance-server/blob/develop/src/main/resources/db/seeds/initial-data.sql) defined by flyway db framework and additional data for different use cases can be loaded into your local Postgres DB by following the steps [below](https://github.com/HL7-DaVinci/postable-remittance-server/wiki/Running-the-service/_edit#local-data).
+It has [initial data seed](https://github.com/HL7-DaVinci/postable-remittance-server/blob/develop/src/main/resources/db/seeds/initial-data.sql) defined by flyway db framework and additional data for different use cases can be loaded into your local Postgres DB by following the steps [below](https://github.com/HL7-DaVinci/postable-remittance-server/wiki#local-data).
 
 ## Running locally or from foundry
 
