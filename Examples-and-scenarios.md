@@ -1,10 +1,11 @@
 This section provides scenarios that demonstrate various capabilities of the FHIR Postable Remit operations. You can also explore these scenarios using the [postman collection](https://github.com/HL7-DaVinci/postable-remittance-server/blob/develop/test-data/HL7-Postable-Remit.postman_collection.json).
 
 ## /$searchByClaim
+Sample request for [/$searchByClaim](https://postable-remittance-server.davinci.hl7.org/swagger-ui/index.html#/Search%20By%20Claim/searchByClaim).
 <details>
-<summary>Sample request for [/$searchByClaim](https://postable-remittance-server.davinci.hl7.org/swagger-ui/index.html#/Search%20By%20Claim/searchByClaim). Click to expand.</summary>
+<summary>Click to expand.</summary>
 
-```
+```json
 {
     "resourceType": "Parameters",
     "parameter": [
@@ -54,10 +55,11 @@ This section provides scenarios that demonstrate various capabilities of the FHI
 </details>
 
 ## /$searchByPatient
+Sample request for [/$searchByPatient](https://postable-remittance-server.davinci.hl7.org/swagger-ui/index.html#/Search%20By%20Patient/searchByPatient).
 <details>
-<summary>Sample request for [/$searchByPatient](https://postable-remittance-server.davinci.hl7.org/swagger-ui/index.html#/Search%20By%20Patient/searchByPatient). Click to expand.</summary>
+<summary>Click to expand.</summary>
 
-```
+```json
 {
   "resourceType": "Parameters",
   "parameter": [
@@ -107,10 +109,11 @@ This section provides scenarios that demonstrate various capabilities of the FHI
 </details>
 
 ## /$searchByPayment
+Sample request for [/$searchByPayment](https://postable-remittance-server.davinci.hl7.org/swagger-ui/index.html#/Search%20By%20Payment/searchByPayment).
 <details>
-<summary>Sample request for [/$searchByPayment](https://postable-remittance-server.davinci.hl7.org/swagger-ui/index.html#/Search%20By%20Payment/searchByPayment). Click to expand.</summary>
+<summary>Click to expand.</summary>
 
-```
+```json
 {
   "resourceType": "Parameters",
   "parameter": [
@@ -174,4 +177,23 @@ This section provides scenarios that demonstrate various capabilities of the FHI
 </details>
 
 ## /$downloadRemittance
+Sample request for [/$downloadRemittance](https://postable-remittance-server.davinci.hl7.org/swagger-ui/index.html#/Download%20Remittance%20Advice/downloadRemittance).
+<details>
+<summary>Click to expand.</summary>
 
+```json
+{
+    "resourceType": "Parameters",
+    "parameter": [
+        {
+            "name": "RemittanceAdviceIdentifier",
+            "valueString": "A123456BCD"
+        },
+        {
+            "name": "RemittanceAdviceType",
+            "valueCode": "PDF"
+        }
+    ]
+}
+```
+</details>
