@@ -129,7 +129,7 @@ Sample request for [/$searchByPayment](https://postable-remittance-server.davinc
       }
     },
     {
-      "name": "Payment",
+      "name": "PaymentInfo",
       "part": [
         {
           "name": "PaymentIssueDate",
